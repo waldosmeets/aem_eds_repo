@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p182038-e1919559.adobeaemcloud.com/bin/franklin.delivery/waldosmeets/aem_eds_repo/main"
+    url: "https://adobe.sharepoint.com/sites/Netherlands-SolutionConsulting/Shared%20Documents/AEM_Document_Authoring_Sites_Root/Waldo_1st_demo"
     type: "markup"
     suffix: ".html"
