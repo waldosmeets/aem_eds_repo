@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
+    url: "https://author-p182038-e1919559.adobeaemcloud.com/bin/franklin.delivery/waldosmeets/aem_eds_repo/main"
     type: "markup"
     suffix: ".html"
